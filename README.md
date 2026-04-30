@@ -1,16 +1,20 @@
-## Hi there 👋
+🚀 How to Use This Template
 
-<!--
-**CyferHorizon/CyferHorizon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+1. Download or fork this repository
+2. Edit the following:
+   - Server name
+   - Server IP
+   - Store items
+   - Contact links
+3. Replace the order form with your own (Google Forms recommended)
+4. Deploy using GitHub Pages
 
-Here are some ideas to get you started:
+⚙️ Recommended Setup
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Use Google Forms for orders
+- Handle payments manually
+- Avoid pay-to-win systems
+
+📢 Credits
+
+If you use this template, please give credit to the original creator.
